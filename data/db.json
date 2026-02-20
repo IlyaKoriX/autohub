@@ -1,0 +1,29 @@
+{
+  "users": [],
+  "cars": [
+    {
+      "id": "11111111-1111-4111-8111-111111111111",
+      "image": "https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=1280&q=80",
+      "name": "BMW M4 Competition",
+      "year": 2022,
+      "color": "Brooklyn Grey",
+      "trim": "Competition xDrive",
+      "drive": "AWD",
+      "mileage": 18500,
+      "description": "Спортивное купе с точным управлением, отличной динамикой и премиальным салоном.",
+      "subscriptions": ["AutoHub Premium"]
+    },
+    {
+      "id": "22222222-2222-4222-8222-222222222222",
+      "image": "https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=1280&q=80",
+      "name": "Toyota Camry",
+      "year": 2020,
+      "color": "Pearl White",
+      "trim": "Prestige",
+      "drive": "FWD",
+      "mileage": 43200,
+      "description": "Надёжный седан для города и трассы с комфортной подвеской и отличной шумоизоляцией.",
+      "subscriptions": ["Без подписки"]
+    }
+  ]
+}

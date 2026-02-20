@@ -1,0 +1,10 @@
+{
+  "name": "autohub",
+  "version": "1.0.0",
+  "description": "AutoHub platform",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js"
+  }
+}
